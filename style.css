@@ -1,0 +1,22 @@
+.ria{
+    display: flex;
+    width: 70%;
+    height: 500px;
+    margin-top: 100;
+    background-color:grey;
+    flex-direction: row;
+    gap: 40px;
+
+}
+.ria div{
+    height: 200px;
+    flex: 1;
+    background-color: azure;
+    margin: 20px;
+    border-radius: 30px;
+    border: 1px solid blue
+
+    
+    
+}
+
